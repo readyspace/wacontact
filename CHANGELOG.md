@@ -2,6 +2,14 @@
 
 Changelog for WAContact https://readyspace.com/whatsapp-contact
 
+## 14 December 2026
+
+WAC Server: No change.
+
+V1 Channel: No change.
+
+V2 Channel (2.3.40): Updated the WhatsApp library. The channel now identifies itself with the current WhatsApp Web version, so WhatsApp is less likely to mark the session as outdated. Wrapped messages, including spoilers, group mentions, and messages forwarded by a bot, now arrive as the message inside. A newly created group lets every member share the group's earlier messages. Sending, incoming callbacks, and phone/LID handling are otherwise unchanged.
+
 ## 5 November 2026
 
 WAC Server: No change.
